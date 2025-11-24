@@ -63,7 +63,7 @@ fn main() {
             }
             "5" => {
                 if let Err(e) = todo_list.save_to_file() {
-                    println!("❌ Error saving tasks: {}", e);
+                    println!("❌ Error saving tasks: {}",e);
                 }
             }
             "6" => {
